@@ -1,0 +1,45 @@
+
+[
+    {
+        "name": "Iceland One",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h10.jpg"
+    },
+    {
+        "name": "Iceland Two",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h11.jpg"
+    },
+    {
+        "name": "Iceland Three",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h16.jpg"
+    },
+    {
+        "name": "Iceland Four",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h12.jpg"
+    },
+    {
+        "name": "Iceland Five",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h13.jpg"
+    },
+    {
+        "name": "Iceland Six",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h14.jpg"
+    },
+    {
+        "name": "Iceland Seven",
+        "price": " 6,008,420",
+        "details": "Modern Maisonete 4 Duplexes, #420 Sing Road",
+        "image": "h15.jpg"
+    }
+]

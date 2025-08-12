@@ -1,0 +1,23 @@
+.cm-container{
+    justify-content: space-around;
+    gap: 1rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.cm-container>img{
+    width: 9rem;
+    height: 9rem;
+    object-fit: cover;
+    border: 1px solid;
+    border-radius: 5px;
+}
+
+/*media query*/
+@media (max-width: 640px){
+    .cm-container{
+        flex-direction: column;
+    }
+    .cm-container>img{
+        width: 80vw;
+    }
+}
